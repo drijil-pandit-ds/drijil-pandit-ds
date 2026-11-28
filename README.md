@@ -10,12 +10,26 @@ I'm an aspiring Software Developer and Data Analyst interested in building pract
 - Ramsheth Thakur College of Commerce and Science
 - Expected Graduation: April 2027
 
-💻 Technical Skills
+### 💻 Technical Skills
 
-- Programming: Java, Python, C#
-- Web & Application Development: .NET, ASP.NET, Android Development
-- Database: SQL
-- Other Areas: Linux, Data Analytics, Machine Learning
+**Programming Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+
+**Web & Application Development**
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+**Database & Other Skills**
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-0078D4?style=for-the-badge)
+
 
 🚀 My Projects
 
