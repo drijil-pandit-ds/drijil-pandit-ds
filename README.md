@@ -59,6 +59,13 @@ An ongoing data-focused project exploring data processing, data workflows and pi
 - "LinkedIn" (https://www.linkedin.com/in/drijil-pandit-ds/)
 - "GitHub" (https://github.com/drijil-pandit-ds/)
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=drijil-pandit-ds&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=drijil-pandit-ds&layout=compact&theme=transparent&hide_border=true)
+
 ---
 
 Always learning, building and improving my technical skills.
